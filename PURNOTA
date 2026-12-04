@@ -1,4 +1,33 @@
-
+#EXTINF:-1,Sony_Aath_(1080p)
+http://27.124.71.27/Sony_Aath/index.m3u8
+#EXTINF:-1,Sony_Entertainment_Television_HD_(1080p)
+http://38.96.178.205/SONYHD/index.m3u8
+#EXTINF:-1,Sooriyan_TV_(1080p)
+https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8
+#EXTINF:-1,South_Vision_(1080p)
+https://live.skystream.in/live/southvsnklm/index.m3u8
+#EXTINF:-1,Spark_TV_(Uganda)_(1080p)
+https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
+#EXTINF:-1,Spektrum_Home_(Czech_Republic)
+http://88.212.15.50/live/test_home_hevc/playlist.m3u8
+#EXTINF:-1,Spondon_(1080p)
+https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
+#EXTINF:-1,SRK_TV_(1080p)
+https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
+#EXTINF:-1,Star_Bharat_(576p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
+#EXTINF:-1,Star_Channel_International_(720p)
+https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
+#EXTINF:-1,Star_Jalsha_HD_(720p)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+#EXTINF:-1,Star_Maa_HD_(720p),
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
+#EXTINF:-1,Star_Pravah_HD_(720p)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
+#EXTINF:-1,Star_Vijay_UK_(396p)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
+#EXTINF:-1,StarPlus
+https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 #EXTINF:-1,China x
 http://192.187.124.34:81/live/gdws4k.m3u8
 #EXTINF:-1,China x
