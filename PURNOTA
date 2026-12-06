@@ -10,9 +10,15 @@ https://ptravelhls.persiana.live/hls/stream.m3u8
 http://63.141.226.98:81/live/cctv7md.m3u8?tm=1796566088&key=a47430b80259e51c6486e5ddf0330d84
 #EXTINF:-1,CCTV10
 http://63.141.239.226:81/live/cctv10md.m3u8?tm=1796566220&key=a9d0dfdc5b3f0c56c5ff12565bcdcd29
+#EXTINF:-1,CCTV17
+http://107.150.50.82:81/live/cctv17.m3u8?tm=1796566622&key=7fe04acc3b1ddff72851d3a1853e45be
 
 #EXTINF:-1,CCTV DISCOVERY 
 http://69.30.196.146:82/live/sjdl.m3u8?jsbt=1796566154&jsbk=42ba8f08b960685662f985c26bead4e4
+
+
+#EXTINF:-1,DISCOVERING CHINA
+https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1,South_Vision_(1080p)
 https://live.skystream.in/live/southvsnklm/index.m3u8
 #EXTINF:-1,CNA
