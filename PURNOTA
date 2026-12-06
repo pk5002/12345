@@ -6,8 +6,8 @@ http://38.96.178.205/SONYHD/index.m3u8
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1,South_Vision_(1080p)
 https://live.skystream.in/live/southvsnklm/index.m3u8
-#EXTINF:-1,Spark_TV_(Uganda)_(1080p)
-https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
+#EXTINF:-1,CNA
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1,Spektrum_Home_(Czech_Republic)
 http://88.212.15.50/live/test_home_hevc/playlist.m3u8
 #EXTINF:-1,Spondon_(1080p)
