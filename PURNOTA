@@ -2,8 +2,8 @@
 http://27.124.71.27/Sony_Aath/index.m3u8
 #EXTINF:-1,Sony_Entertainment_Television_HD_(1080p)
 http://38.96.178.205/SONYHD/index.m3u8
-#EXTINF:-1,Sooriyan_TV_(1080p)
-https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8
+#EXTINF:-1,SYFY
+http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1,South_Vision_(1080p)
 https://live.skystream.in/live/southvsnklm/index.m3u8
 #EXTINF:-1,Spark_TV_(Uganda)_(1080p)
