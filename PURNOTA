@@ -6,6 +6,13 @@ http://38.96.178.205/SONYHD/index.m3u8
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1,PERSIANA GLOBAL
 https://ptravelhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1,CCTV7
+http://63.141.226.98:81/live/cctv7md.m3u8?tm=1796566088&key=a47430b80259e51c6486e5ddf0330d84
+#EXTINF:-1,CCTV10
+http://63.141.239.226:81/live/cctv10md.m3u8?tm=1796566220&key=a9d0dfdc5b3f0c56c5ff12565bcdcd29
+
+#EXTINF:-1,CCTV DISCOVERY 
+http://69.30.196.146:82/live/sjdl.m3u8?jsbt=1796566154&jsbk=42ba8f08b960685662f985c26bead4e4
 #EXTINF:-1,South_Vision_(1080p)
 https://live.skystream.in/live/southvsnklm/index.m3u8
 #EXTINF:-1,CNA
