@@ -12,8 +12,8 @@ https://ptravelhls.persiana.live/hls/stream.m3u8
 http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
 #EXTINF:-1,CCTV10
 http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
-#EXTINF:-1,CCTV17
-http://107.150.50.82:81/live/cctv17.m3u8?tm=1796566622&key=7fe04acc3b1ddff72851d3a1853e45be
+#EXTINF:-1,groovytv
+http://web.onair-radio.eu:1935/groovytv/groovytv/chunklist_w724599942.m3u8
 
 #EXTINF:-1,CCTV DISCOVERY 
 http://69.30.196.146:82/live/sjdl.m3u8?jsbt=1796566154&jsbk=42ba8f08b960685662f985c26bead4e4
