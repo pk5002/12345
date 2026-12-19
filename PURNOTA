@@ -15,8 +15,8 @@ http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
 #EXTINF:-1,groovytv
 http://web.onair-radio.eu:1935/groovytv/groovytv/chunklist_w724599942.m3u8
 
-#EXTINF:-1,CCTV DISCOVERY 
-http://69.30.196.146:82/live/sjdl.m3u8?jsbt=1796566154&jsbk=42ba8f08b960685662f985c26bead4e4
+#EXTINF:-1,FILM PLUS  
+http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
 #EXTINF:-1,STAR WORLD HD
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 #EXTINF:-1,CHINA TV
