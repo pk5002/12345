@@ -6,15 +6,18 @@ http://27.124.71.27/Sony_Aath/index.m3u8
 http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1,SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
+#EXTINF:-1,FLIM BOX ONE
+http://88.212.15.50/live/test_filmbox/playlist.m3u8
 #EXTINF:-1,PERSIANA GLOBAL
 https://ptravelhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,BOXEXTRA
+#EXTINF:-1,FLIM BOXEXTRA
 http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
-#EXTINF:-1,CCTV10
+#EXTINF:-1,FLIM BOX EXTRA
 http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
 #EXTINF:-1,groovytv
 http://web.onair-radio.eu:1935/groovytv/groovytv/chunklist_w724599942.m3u8
-
+#EXTINF:-1,FILM BOX HUNGARY
+http://88.212.7.14/live/filmbox_hungary/index.m3u8
 #EXTINF:-1,FILM PLUS  
 http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
 #EXTINF:-1,STAR WORLD HD
